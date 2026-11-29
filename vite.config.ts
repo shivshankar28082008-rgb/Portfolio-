@@ -6,6 +6,8 @@ import {defineConfig} from 'vite';
 
 export default defineConfig(() => {
   return {
+    // GitHub Pages serves this project from /Portfolio-/ rather than the domain root.
+    base: '/Portfolio-/',
     plugins: [
       react(),
       tailwindcss(),
