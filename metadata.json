@@ -1,0 +1,6 @@
+{
+  "name": "Unigrova — CEO 3D Portfolio",
+  "description": "Interactive Three.js 3D creative portfolio for the Founder and CEO of Unigrova, showcasing HTML, CSS, JavaScript, Canva design, and cinematic video editing.",
+  "requestFramePermissions": [],
+  "majorCapabilities": ["MAJOR_CAPABILITY_SERVER_SIDE_GEMINI_API"]
+}
