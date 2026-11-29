@@ -1,29 +1,36 @@
 <!doctype html>
-<html lang="en" class="scroll-smooth">
+<html lang="en">
   <head>
     <meta charset="UTF-8" />
     <meta name="viewport" content="width=device-width, initial-scale=1.0" />
-    <title>Tannu Kumari — CEO of UniGrova | Interactive 3D Portfolio</title>
-    <meta
-      name="description"
-      content="Tannu Kumari, Chief Executive Officer (CEO) of UniGrova — Leading Ideas. Creating Impact. Interactive 3D portfolio featuring the UniGrova technology ecosystem, real engineering projects, skills, and creative work."
-    />
-    <meta property="og:title" content="Tannu Kumari — CEO of UniGrova" />
-    <meta
-      property="og:description"
-      content="Leading Ideas. Creating Impact. Explore Tannu Kumari's interactive 3D portfolio, UniGrova ecosystem, verified projects, and live GitHub activity."
-    />
-    <meta property="og:type" content="website" />
-    <meta name="twitter:card" content="summary_large_image" />
-    <link rel="preconnect" href="https://fonts.googleapis.com" />
-    <link rel="preconnect" href="https://fonts.gstatic.com" crossorigin />
-    <link
-      href="https://fonts.googleapis.com/css2?family=Bebas+Neue&family=JetBrains+Mono:wght@400;500;600&family=Plus+Jakarta+Sans:wght@400;500;600;700;800&display=swap"
-      rel="stylesheet"
-    />
+    <meta name="theme-color" content="#08090d" />
+    <title>Tannu Kumari — CEO of UniGrova | Portfolio</title>
+    <meta name="description" content="Tannu Kumari, CEO of UniGrova. Leading Ideas. Creating Impact." />
+    <style>
+      *{box-sizing:border-box}html{scroll-behavior:smooth}body{margin:0;background:#08090d;color:#f5f6fa;font-family:Arial,Helvetica,sans-serif}
+      .fallback{min-height:100vh;display:flex;align-items:center;justify-content:center;padding:48px 22px;background:radial-gradient(ellipse at 80% 15%,#401016 0,transparent 38%),#08090d}
+      .wrap{width:min(1050px,100%)}.eyebrow{color:#ff5964;font-size:12px;font-weight:700;letter-spacing:.24em;text-transform:uppercase}
+      h1{font-size:clamp(42px,8vw,86px);line-height:.98;letter-spacing:-.055em;margin:22px 0}
+      h1 span{color:#f04452}.lead{max-width:680px;color:#b8bfd1;font-size:clamp(16px,2vw,20px);line-height:1.7}
+      .links{display:flex;gap:12px;flex-wrap:wrap;margin-top:32px}.links a{display:inline-block;padding:13px 20px;border:1px solid #454957;border-radius:9px;color:#fff;text-decoration:none;font-weight:700}
+      .links a.primary{background:#e50914;border-color:#e50914}.note{margin-top:44px;color:#7f879a;font-size:12px;line-height:1.6}
+    </style>
   </head>
-  <body class="bg-[#08090D] text-[#F5F6FA] antialiased selection:bg-[#E50914]/35 selection:text-white">
-    <div id="root"></div>
+  <body>
+    <div id="root">
+      <main class="fallback">
+        <div class="wrap">
+          <div class="eyebrow">T Series · Portfolio</div>
+          <h1>Tannu Kumari<br/><span>CEO of UniGrova</span></h1>
+          <p class="lead">Leading Ideas. Creating Impact. Explore my work across the UniGrova technology ecosystem, projects, skills and creative portfolio.</p>
+          <div class="links">
+            <a class="primary" href="https://unigrova.com/" target="_blank" rel="noopener noreferrer">Explore UniGrova</a>
+            <a href="https://github.com/shivshankar28082008-rgb" target="_blank" rel="noopener noreferrer">GitHub</a>
+          </div>
+          <p class="note">Portfolio · Technology · Projects · Creative Work</p>
+        </div>
+      </main>
+    </div>
     <script type="module" src="/src/main.tsx"></script>
   </body>
 </html>
