@@ -1,4 +1,4 @@
-import { Component, StrictMode, type ErrorInfo, type ReactNode } from 'react';
+import { Component, type ErrorInfo, type ReactNode } from 'react';
 import { createRoot } from 'react-dom/client';
 import App from './App.tsx';
 import './index.css';
@@ -44,9 +44,7 @@ class PortfolioErrorBoundary extends Component<
 }
 
 createRoot(document.getElementById('root')!).render(
-  <StrictMode>
-    <PortfolioErrorBoundary>
-      <App />
-    </PortfolioErrorBoundary>
-  </StrictMode>
+  <PortfolioErrorBoundary>
+    <App />
+  </PortfolioErrorBoundary>
 );
