@@ -161,10 +161,15 @@ export function HeroThreeCanvas() {
 
     const scene = new THREE.Scene();
 
-    const pmremGenerator = new THREE.PMREMGenerator(renderer);
-    const envTex = pmremGenerator.fromScene(new RoomEnvironment(), 0.04).texture;
-    scene.environment = envTex;
-    pmremGenerator.dispose();
+    let envTex: THREE.Texture | null = null;
+    try {
+      const pmremGenerator = new THREE.PMREMGenerator(renderer);
+      envTex = pmremGenerator.fromScene(new RoomEnvironment(), 0.04).texture;
+      scene.environment = envTex;
+      pmremGenerator.dispose();
+    } catch {
+      envTex = null;
+    }
 
     const camera = new THREE.PerspectiveCamera(42, width / Math.max(height, 1), 0.1, 100);
     camera.position.set(0, 0.2, 10.5);
@@ -425,7 +430,7 @@ export function HeroThreeCanvas() {
         if (Array.isArray(mat)) mat.forEach((m) => m.dispose());
         else if (mat) mat.dispose();
       });
-      envTex.dispose();
+      envTex?.dispose();
       renderer.dispose();
       if (renderer.domElement.parentNode === container) {
         container.removeChild(renderer.domElement);

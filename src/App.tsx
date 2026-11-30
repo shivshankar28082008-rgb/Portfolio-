@@ -33,9 +33,11 @@ import { fetchPublicGitHubActivity, type GitHubActivityPayload } from './utils/g
 gsap.registerPlugin(ScrollTrigger);
 
 function shouldShowIntroOnLoad(): boolean {
-  // Keep the cinematic intro available through the replay button, but never
-  // cover the actual portfolio on a first visit (especially on static hosting).
-  return false;
+  if (typeof window === 'undefined') return false;
+  const params = new URLSearchParams(window.location.search);
+  if (params.get('autostart') === '1') return false;
+  if (window.matchMedia('(prefers-reduced-motion: reduce)').matches) return false;
+  return true;
 }
 
 export default function App() {

@@ -1,3 +1,5 @@
+import { resolvePublicAsset } from '../utils/assetUrl';
+
 export const FOUNDER_NAME = 'Tannu Kumari';
 export const FOUNDER_ROLE = 'Chief Executive Officer (CEO)';
 export const COMPANY_NAME = 'UniGrova';
@@ -29,7 +31,7 @@ export const PORTRAIT_GALLERY: PortraitItem[] = [
     id: 'blazer',
     label: 'CEO Portrait',
     caption: 'Tannu Kumari · CEO of UniGrova',
-    src: `${import.meta.env.BASE_URL}assets/aistudio/Whats-App-Image-2026-09-15-at-5-48-50-PM_78e45e3d.jpg`,
+    src: resolvePublicAsset('assets/aistudio/Whats-App-Image-2026-09-15-at-5-48-50-PM_78e45e3d.jpg'),
     objectPosition: '50% 18%',
     accentFrom: '#4567E8',
     accentTo: '#F5A8CF',
@@ -38,7 +40,7 @@ export const PORTRAIT_GALLERY: PortraitItem[] = [
     id: 'executive',
     label: 'Studio Frame',
     caption: 'Tannu Kumari · Creative Direction',
-    src: `${import.meta.env.BASE_URL}assets/aistudio/Confident_Monochrome_Studio_Portrait_709a83d7.png`,
+    src: resolvePublicAsset('assets/aistudio/Confident_Monochrome_Studio_Portrait_709a83d7.png'),
     objectPosition: '50% 14%',
     accentFrom: '#A78BFA',
     accentTo: '#D9EEFF',
@@ -47,7 +49,7 @@ export const PORTRAIT_GALLERY: PortraitItem[] = [
     id: 'denim',
     label: 'Outdoor Denim',
     caption: 'Tannu Kumari · Innovation & Vision',
-    src: `${import.meta.env.BASE_URL}assets/aistudio/Moody_Denim_Portrait_with_Sunglasses_a5f53e2e.png`,
+    src: resolvePublicAsset('assets/aistudio/Moody_Denim_Portrait_with_Sunglasses_a5f53e2e.png'),
     objectPosition: '50% 16%',
     accentFrom: '#4567E8',
     accentTo: '#A78BFA',
@@ -56,7 +58,7 @@ export const PORTRAIT_GALLERY: PortraitItem[] = [
     id: 'classic',
     label: 'Classic White',
     caption: 'Tannu Kumari · Digital Leadership',
-    src: `${import.meta.env.BASE_URL}assets/aistudio/Stylish_South_Asian_Woman_in_White_Shirt_f48a37e7.png`,
+    src: resolvePublicAsset('assets/aistudio/Stylish_South_Asian_Woman_in_White_Shirt_f48a37e7.png'),
     objectPosition: '50% 16%',
     accentFrom: '#FFB6A6',
     accentTo: '#E9DFFF',

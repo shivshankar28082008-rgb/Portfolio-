@@ -6,6 +6,7 @@ import {
   UNIGROVA_STORY_CHAPTERS,
   VERIFIED_PROJECTS,
 } from '../data/portfolioData';
+import { resolvePublicAsset } from './assetUrl';
 import {
   formatCinemaTimecode,
   getIntroActAtTime,
@@ -161,5 +162,25 @@ test('15-second intro sequence timeline spans 15000ms across 6 contiguous acts a
   assert.equal(formatCinemaTimecode(8400), '00:08 / 00:15');
   assert.equal(formatCinemaTimecode(15000), '00:15 / 00:15');
 });
+
+test('resolvePublicAsset produces subpath-safe URLs for GitHub Pages and local dev', () => {
+  assert.equal(
+    resolvePublicAsset('/assets/aistudio/photo.jpg', './'),
+    './assets/aistudio/photo.jpg'
+  );
+  assert.equal(
+    resolvePublicAsset('assets/aistudio/photo.jpg', '/'),
+    '/assets/aistudio/photo.jpg'
+  );
+  assert.equal(
+    resolvePublicAsset('/assets/aistudio/photo.jpg', '/tannu-portfolio/'),
+    '/tannu-portfolio/assets/aistudio/photo.jpg'
+  );
+  assert.equal(
+    resolvePublicAsset('./assets/aistudio/photo.jpg', '/tannu-portfolio'),
+    '/tannu-portfolio/assets/aistudio/photo.jpg'
+  );
+});
+
 
 
